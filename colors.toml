@@ -1,0 +1,54 @@
+# Nelumbo
+#
+# Bubblegum pinks for apps over a Matrix-green desktop.
+#
+# The app palette is drawn from Pink Pixel's "Pink Pixel Bubblegum" VS Code
+# theme: near-black #060507, lavender foreground #e0a4fe, hot pink #ff4f9a and
+# focus pink #ff6ba8, mint #8cf7c9, cyan #68ffff, sky #57dffd and soft pink.
+# The desktop pins below keep the Hyprland borders and the boot/login splash in
+# the Matrix phosphor greens from #0D0208, #003B00, #008F11 and #00FF41, and
+# shell.toml (copied from the Matrix shell surfaces) keeps the bar, menus,
+# notifications, OSD and lock screen green.
+
+mode = "dark"
+
+accent = "#ff6ba8"                # Bubblegum focus pink
+selection = "#3b1329"             # #ff4f9a30 over #060507, opaque for contrast
+selection_foreground = "#fffafc"  # Bubblegum bright white
+muted = "#7c6570"                 # Bubblegum line-number/comment grey
+
+background = "#060507"            # Bubblegum editor background
+dark_background = "#040305"       # one step darker
+darker_background = "#020102"     # deepest surface
+lighter_background = "#190f15"    # Bubblegum active-tab surface
+
+foreground = "#e0a4fe"            # Bubblegum lavender text
+dark_foreground = "#a88ca0"       # dim lavender for secondary text
+light_foreground = "#ffc2d8"      # Bubblegum soft pink
+bright_foreground = "#fffafc"     # Bubblegum bright white
+
+# Desktop stays Matrix green.
+hyprland_active_border = "rgba(00ff41ee) rgba(008f11ee) 45deg"
+hyprland_inactive_border = "rgba(003b00aa)"
+
+# Boot splash, login screen and shutdown icon keep the Matrix palette.
+splash_background = "#0d0208"
+splash_foreground = "#00ff41"
+splash_accent = "#00ff41"
+splash_error = "#f6fff6"
+
+red = "#ff7fae"                   # Bubblegum ansiRed
+yellow = "#ffe96c"                # Bubblegum ansiYellow
+orange = "#ffc2d8"                # Bubblegum soft pink (warm accent)
+green = "#8cf7c9"                 # Bubblegum ansiGreen (mint)
+cyan = "#68ffff"                  # Bubblegum ansiCyan
+blue = "#57dffd"                  # Bubblegum ansiBlue
+magenta = "#ff4f9a"               # Bubblegum ansiMagenta (hot pink)
+brown = "#b0848f"                 # muted rose-brown derived from the palette
+
+bright_red = "#ffa6c8"            # lighter Bubblegum pink
+bright_yellow = "#ffe2a2"         # Bubblegum ansiBrightYellow
+bright_green = "#bdfce0"          # Bubblegum ansiBrightGreen
+bright_cyan = "#9cffff"           # lighter Bubblegum cyan
+bright_blue = "#8fe8ff"           # lighter Bubblegum sky
+bright_magenta = "#ff8db8"        # Bubblegum ansiBrightMagenta
