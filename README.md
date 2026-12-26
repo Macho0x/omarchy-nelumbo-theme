@@ -14,9 +14,9 @@ for apps, while the desktop stays Matrix phosphor green.
   boot/login splash take explicit green pins from `colors.toml`, and
   `shell.toml` pins the bar, menus, notifications, OSD and lock screen to the
   Matrix green palette (`#0D0208` / `#00FF41`).
-- **Live wallpapers** — each still has a matching 8-second 4K loop in
-  `backgrounds/loops/`, so the pond, stars and mandala move under Omarchy's
-  OWE background layer while the WebP stays the poster/fallback.
+- **Animated intros** — each still has a matching 5-second 4K one-shot intro in
+  `backgrounds/intros/`, played by Omarchy once when the background loads and
+  settling onto the still. Nothing keeps moving after the intro.
 
 ![Nelumbo preview](preview.png)
 
@@ -62,7 +62,7 @@ nelumbo` again.
 | `colors.toml` | Bubblegum app palette plus Matrix-green Hyprland and splash pins |
 | `shell.toml` | Pins the Omarchy shell bar, menus, notifications, OSD and lock to Matrix green |
 | `backgrounds/` | Four 3840×2160 wallpapers: Sacred Bloom, Neon Water Garden, Midnight Bud, Lotus Mandala |
-| `backgrounds/loops/` | Four 8-second 4K live loops matched to the wallpapers |
+| `backgrounds/intros/` | Four 5-second 4K one-shot intros matched to the wallpapers |
 | `extras/wallpapers/` | Two bonus wallpapers: Electric Lotus, Neon Lilies |
 | `vscode.json` | Names the Pink Pixel Bubblegum extension/theme for Cursor and VS Code |
 | `preview.png` | Illustrative desktop preview |
@@ -106,24 +106,25 @@ Lotus Mandala is an original vector work. Full sources and credits are in
 The two bonus wallpapers in `extras/wallpapers/` can be copied into
 `backgrounds/` if you want all six in rotation.
 
-### Live loops
+### Animated intros
 
-Omarchy's OWE background player pairs a still with a video of the same basename
-in the sibling `loops/` directory, so `1-sacred-bloom.webp` plays
-`loops/1-sacred-bloom.mp4`.
+Omarchy plays a still's one-shot intro when the background loads: a matching
+clip in the sibling `intros/` directory, so `1-sacred-bloom.webp` plays
+`intros/1-sacred-bloom.mp4` once, then hands back to the WebP still.
 
-| Wallpaper | Motion |
+| Wallpaper | Intro |
 |---|---|
-| Sacred Bloom | Slow breathing zoom, drifting bokeh, pond ripples and gold/cyan/pink orbit glints |
-| Neon Water Garden | Slow floating pan, drifting motes and ripple rings around the lilies |
-| Midnight Bud | Twinkling stars, drifting bokeh, orbit glints and a pulsing bud/crescent glow |
-| Lotus Mandala | Pulsing center, radial ripple rings and counter-rotating glint rings |
+| Sacred Bloom | Pink and cyan light seed blooms into a soft iris reveal, with drifting bokeh, orbit glints and pond ripples, then settles on the still |
+| Neon Water Garden | A pink-cyan ripple opens over the pond while lilies, motes and glints drift, then settles on the still |
+| Midnight Bud | A lavender seed opens into the glowing bud and crescent, with twinkling stars and orbit glints, then settles on the still |
+| Lotus Mandala | A warm gold seed unfolds into the mandala, with pulsing rings and counter-rotating glints, then settles on the still |
 
-All four loops are 3840×2160, 24 fps, H.264/yuv420p, 8-second seamless loops
-with no audio. With the OWE 0.2.20 build currently shipped in Omarchy, theme
-loops play on AC power while Hyprland animations are on; unplugged, OWE returns
-to the still. `owe pause` holds the current frame and `owe resume` continues.
-The two bonus wallpapers in `extras/wallpapers/` remain stills.
+All four intros are 3840×2160, 30 fps, 5 seconds, H.264 High/yuv420p, with no
+audio. Each intro runs once and ends on the exact still, so the wallpaper stops
+moving when the clip finishes. Enable Omarchy's background intros with
+`omarchy theme bg intro enable` and check with `omarchy theme bg intro status`;
+the intro also needs Hyprland animations on. The two bonus wallpapers in
+`extras/wallpapers/` remain stills.
 
 ## License
 
