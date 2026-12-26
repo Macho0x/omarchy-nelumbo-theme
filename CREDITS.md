@@ -28,5 +28,12 @@ halo and particle effects.
 | `electric-lotus.webp` | "A purple coloured lotus flower with blurred green leaves" | Makarand Mane | CC0 1.0 — https://wordpress.org/photos/photo/84865c60af/ |
 | `neon-lilies.webp` | "Two vibrant pink water lilies blooming among green pads" | Raúl Castro Acuña | CC0 1.0 — https://wordpress.org/photos/photo/9256b139ba/ |
 
+## Animated loops in `backgrounds/loops/`
+
+Each loop is an animated derivative of its matching wallpaper above, made for
+Nelumbo on 2026-12-26. No new source material was introduced: the photo-derived
+loops remain CC0 1.0, and the Lotus Mandala loop derives from the original
+vector work and is also CC0 1.0.
+
 The web and vector sources above were marked CC0 on their source pages at the
 time of creation. No DeviantArt artwork or watermarked material is used.
